@@ -178,7 +178,7 @@ val forceLicensedStatePatch = bytecodePatch(
     name = "Force licensed state",
     description = "Makes the licence verdict always positive and rewrites stored trial/locked " +
         "entitlement values to the purchased value, so premium features stay unlocked.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
