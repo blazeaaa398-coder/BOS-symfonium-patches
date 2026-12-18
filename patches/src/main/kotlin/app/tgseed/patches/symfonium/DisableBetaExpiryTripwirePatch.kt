@@ -46,7 +46,7 @@ val disableBetaExpiryTripwirePatch = bytecodePatch(
     name = "Disable beta expiry tripwire",
     description = "Stops the app from randomly replacing the requested screen with the " +
         "\"beta version has expired\" update wall.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
