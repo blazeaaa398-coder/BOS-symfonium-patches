@@ -25,7 +25,7 @@ val disableLeakCanaryPatch = patch(
     name = "Disable LeakCanary",
     description = "Stops the bundled LeakCanary memory profiler from installing itself by " +
         "making its ContentProvider onCreate() return false.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
