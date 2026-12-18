@@ -35,7 +35,7 @@ val removeThirdPartyQrServicePatch = patch(
     name = "Remove third-party QR code service",
     description = "Points the share-as-QR image URL at a local placeholder so shared content " +
         "is never sent to api.qrserver.com.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
