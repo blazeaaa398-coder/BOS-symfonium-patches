@@ -110,7 +110,7 @@ val hideTrialCardPatch = bytecodePatch(
     name = "Hide trial card",
     description = "Stops the licence screen from showing the free-trial expiry card and its " +
         "purchase button by never storing the trial end date the server reports.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
