@@ -39,7 +39,7 @@ val disableMatomoAnalyticsPatch = bytecodePatch(
     name = "Disable Matomo analytics",
     description = "Rewrites the Matomo collector URL so every analytics beacon targets an " +
         "unroutable host. The Tracker is still constructed; nothing is ever delivered.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
@@ -77,7 +77,7 @@ val disableFirebaseAnalyticsPatch = bytecodePatch(
     name = "Disable Firebase Analytics",
     description = "Makes every void method of FirebaseAnalytics return immediately, so no analytics " +
         "event is recorded or uploaded. Getters and getInstance() are untouched.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
@@ -108,7 +108,7 @@ val disableCrashlyticsReportingPatch = bytecodePatch(
     name = "Disable Crashlytics",
     description = "Makes the Crashlytics Firebase registrar report no components, so the SDK is never " +
         "instantiated and its crash handler is never installed.",
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_SYMFONIUM)
 
